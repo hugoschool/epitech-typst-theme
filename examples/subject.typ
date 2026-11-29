@@ -92,15 +92,29 @@
 
   == Unordered
 
+  Unordered list using `list`
+
   - a
   - b
   - c
 
   == Ordered
 
+  Ordered list using `enum`
+
   1. one
   2. two
   3. three
+
+  #note([
+    Use them in annotations:
+    + maybe
+    + like
+    - this
+      - it's
+        - kind
+          - of fun!
+  ])
 ])
 
 #subject-page([

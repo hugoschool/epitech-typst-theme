@@ -95,5 +95,16 @@
     fill: rgb(248, 250, 252),
   )
 
+  #let list-padding = 15pt;
+
+  #show list: it => pad(
+    it,
+    left: list-padding,
+  )
+  #show enum: it => pad(
+    it,
+    left: list-padding,
+  )
+
   #doc
 ]
